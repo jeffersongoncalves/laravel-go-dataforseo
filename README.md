@@ -2,6 +2,10 @@
 
 # Laravel Go DataForSEO
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-dataforseo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-dataforseo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-dataforseo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-dataforseo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-dataforseo?style=flat-square)](LICENSE.md)
+
 [DataForSEO](https://dataforseo.com) v3 API client for [Laravel for Go](https://laravel.com/go). It covers Google SERP, keyword data (Google Ads search volume and Google Trends), live backlinks, the instant on-page audit and DataForSEO Labs. It's built on the framework's HTTP client, so `httpclienttest` fakes work in your tests.
 
 Go port of [jeffersongoncalves/laravel-dataforseo](https://github.com/jeffersongoncalves/laravel-dataforseo).
